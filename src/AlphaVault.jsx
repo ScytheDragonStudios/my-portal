@@ -29,6 +29,13 @@ export default function AlphaVault({ onBack }) {
       type: "external",
       file: "https://mycelia-alpha.onrender.com",
       controls: "Left click and move mouse to infect and pick options"
+    },
+    {
+      id: "eclipse100",
+      title: "04 // Eclipse 100 (demo)",
+      type: "encrypted",
+      file: "./builds/eclipse100.enc",
+      controls: "WSAD Move, all keybinds are listed in game"
     }
   ];
 
