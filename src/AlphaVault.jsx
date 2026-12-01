@@ -35,7 +35,7 @@ export default function AlphaVault({ onBack }) {
       title: "04 // Eclipse 100 (demo)",
       type: "encrypted",
       file: "./builds/eclipse100.enc",
-      controls: "WSAD Move, all keybinds are listed in game"
+      controls: "WSAD Move, all keybinds are listed in game; best done in fullscreen"
     }
   ];
 
